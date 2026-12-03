@@ -1,23 +1,70 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>My Landing Page</title>
-  <link rel="stylesheet" href="style.css">
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Your Brand</title>
+    <link rel="stylesheet" href="style.css">
 </head>
 <body>
-  <header class="hero">
-    <img src="images/logo.png" alt="Company logo" class="logo">
-    <h1>Your Headline Goes Here</h1>
-    <p>One or two sentences that explain what you offer and why it matters.</p>
-    <a href="mailto:you@example.com" class="button">Get in Touch</a>
-  </header>
-  <section class="features">
-    <div><h2>Feature One</h2><p>Short description.</p></div>
-    <div><h2>Feature Two</h2><p>Short description.</p></div>
-    <div><h2>Feature Three</h2><p>Short description.</p></div>
-  </section>
-  <footer>© 2026 Your Name</footer>
+
+    <header>
+        <nav class="navbar">
+            <div class="logo">YourBrand</div>
+            <ul class="nav-links">
+                <li><a href="#features">Features</a></li>
+                <li><a href="#about">About</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+        </nav>
+
+        <div class="hero">
+            <div class="hero-content">
+                <h1>Build Something Amazing</h1>
+                <p>Create, launch, and grow your business with our powerful platform.</p>
+                <button id="cta-btn">Get Started</button>
+            </div>
+        </div>
+    </header>
+
+    <section id="features" class="features">
+        <h2>Why Choose Us?</h2>
+
+        <div class="feature-grid">
+            <div class="card">
+                <h3>Fast</h3>
+                <p>Optimized for speed and performance.</p>
+            </div>
+
+            <div class="card">
+                <h3>Secure</h3>
+                <p>Built with industry-leading security practices.</p>
+            </div>
+
+            <div class="card">
+                <h3>Scalable</h3>
+                <p>Grow your business without limitations.</p>
+            </div>
+        </div>
+    </section>
+
+    <section id="about" class="about">
+        <h2>About Us</h2>
+        <p>
+            We help businesses transform ideas into successful products with
+            modern technology and beautiful design.
+        </p>
+    </section>
+
+    <section id="contact" class="contact">
+        <h2>Ready to Start?</h2>
+        <button class="secondary-btn">Contact Us</button>
+    </section>
+
+    <footer>
+        <p>&copy; 2026 YourBrand. All Rights Reserved.</p>
+    </footer>
+
+    <script src="script.js"></script>
 </body>
 </html>
